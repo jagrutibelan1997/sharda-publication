@@ -1,0 +1,254 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "useRootPaddingAwareAlignments": true,
+    "layout": {
+      "contentSize": "780px",
+      "wideSize": "1280px"
+    },
+    "color": {
+      "custom": true,
+      "link": true,
+      "defaultPalette": false,
+      "palette": [
+        {
+          "name": "Ink Primary",
+          "slug": "primary",
+          "color": "#0f172a"
+        },
+        {
+          "name": "Editorial Crimson",
+          "slug": "accent",
+          "color": "#b91c1c"
+        },
+        {
+          "name": "Accent Hover",
+          "slug": "accent-hover",
+          "color": "#991b1b"
+        },
+        {
+          "name": "Ink Secondary",
+          "slug": "secondary",
+          "color": "#334155"
+        },
+        {
+          "name": "Ink Muted",
+          "slug": "muted",
+          "color": "#64748b"
+        },
+        {
+          "name": "Surface Light",
+          "slug": "surface",
+          "color": "#f8fafc"
+        },
+        {
+          "name": "Surface Elevated",
+          "slug": "surface-elevated",
+          "color": "#f1f5f9"
+        },
+        {
+          "name": "Border Light",
+          "slug": "border",
+          "color": "#e2e8f0"
+        },
+        {
+          "name": "Pure White",
+          "slug": "background",
+          "color": "#ffffff"
+        },
+        {
+          "name": "Gold Accent",
+          "slug": "gold",
+          "color": "#d97706"
+        }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "customFontSize": true,
+      "lineHeight": true,
+      "fontStyle": true,
+      "fontWeight": true,
+      "letterSpacing": true,
+      "textDecoration": true,
+      "fontFamilies": [
+        {
+          "fontFamily": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif",
+          "name": "System UI (Sans)",
+          "slug": "sans"
+        },
+        {
+          "fontFamily": "Charter, 'Bitstream Charter', 'Sitka Text', Cambria, Georgia, serif",
+          "name": "Editorial Serif",
+          "slug": "serif"
+        },
+        {
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
+          "name": "Monospace",
+          "slug": "mono"
+        }
+      ],
+      "fontSizes": [
+        {
+          "name": "Small",
+          "size": "0.875rem",
+          "slug": "small"
+        },
+        {
+          "name": "Base",
+          "size": "1rem",
+          "slug": "base"
+        },
+        {
+          "name": "Medium",
+          "size": "1.125rem",
+          "slug": "medium"
+        },
+        {
+          "name": "Large",
+          "size": "1.375rem",
+          "slug": "large"
+        },
+        {
+          "name": "X-Large",
+          "size": "1.75rem",
+          "slug": "x-large"
+        },
+        {
+          "name": "2X-Large",
+          "size": "2.25rem",
+          "slug": "2x-large"
+        },
+        {
+          "name": "3X-Large",
+          "size": "3rem",
+          "slug": "3x-large"
+        }
+      ]
+    },
+    "spacing": {
+      "blockGap": true,
+      "margin": true,
+      "padding": true,
+      "units": ["px", "em", "rem", "vh", "vw", "%"]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--background)",
+      "text": "var(--wp--preset--color--primary)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--sans)",
+      "fontSize": "var(--wp--preset--font-size--base)",
+      "lineHeight": "1.65"
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--primary)"
+        },
+        ":hover": {
+          "color": {
+            "text": "var(--wp--preset--color--accent)"
+          }
+        }
+      },
+      "h1": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--serif)",
+          "fontSize": "var(--wp--preset--font-size--3x-large)",
+          "fontWeight": "700",
+          "lineHeight": "1.15"
+        },
+        "spacing": {
+          "margin": {
+            "top": "0",
+            "bottom": "1.25rem"
+          }
+        }
+      },
+      "h2": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--serif)",
+          "fontSize": "var(--wp--preset--font-size--2x-large)",
+          "fontWeight": "700",
+          "lineHeight": "1.2"
+        },
+        "spacing": {
+          "margin": {
+            "top": "1.75rem",
+            "bottom": "1rem"
+          }
+        }
+      },
+      "h3": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--serif)",
+          "fontSize": "var(--wp--preset--font-size--x-large)",
+          "fontWeight": "600",
+          "lineHeight": "1.25"
+        },
+        "spacing": {
+          "margin": {
+            "top": "1.5rem",
+            "bottom": "0.75rem"
+          }
+        }
+      },
+      "h4": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--sans)",
+          "fontSize": "var(--wp--preset--font-size--large)",
+          "fontWeight": "600",
+          "lineHeight": "1.3"
+        }
+      }
+    },
+    "blocks": {
+      "core/paragraph": {
+        "spacing": {
+          "margin": {
+            "bottom": "1.25rem"
+          }
+        }
+      },
+      "core/pullquote": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--serif)",
+          "fontSize": "var(--wp--preset--font-size--large)",
+          "fontStyle": "italic",
+          "lineHeight": "1.4"
+        },
+        "border": {
+          "top": {
+            "color": "var(--wp--preset--color--accent)",
+            "style": "solid",
+            "width": "3px"
+          },
+          "bottom": {
+            "color": "var(--wp--preset--color--accent)",
+            "style": "solid",
+            "width": "3px"
+          }
+        }
+      },
+      "core/quote": {
+        "border": {
+          "left": {
+            "color": "var(--wp--preset--color--accent)",
+            "style": "solid",
+            "width": "4px"
+          }
+        },
+        "spacing": {
+          "padding": {
+            "left": "1.25rem"
+          }
+        }
+      }
+    }
+  }
+}

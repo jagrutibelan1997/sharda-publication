@@ -1,0 +1,56 @@
+/* Theme Custom Animations & Micro-Interactions */
+.aisa-hero-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.aisa-hero-badge {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  background: rgba(99, 102, 241, 0.12);
+  border-radius: 9999px;
+  border: 1px solid rgba(99, 102, 241, 0.25);
+}
+
+.aisa-card-service > div,
+.aisa-project-card > div {
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
+}
+
+.aisa-card-service > div:hover,
+.aisa-project-card > div:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.15);
+}
+
+.wp-block-button__link {
+  transition: transform 0.15s ease, filter 0.15s ease, box-shadow 0.15s ease;
+}
+
+.wp-block-button__link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px -5px rgba(99, 102, 241, 0.35);
+}
+
+.aisa-faq-item summary {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.aisa-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.aisa-faq-item summary::after {
+  content: '+';
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: var(--wp--preset--color--accent);
+  transition: transform 0.2s ease;
+}
+
+.aisa-faq-item[open] summary::after {
+  transform: rotate(45deg);
+}

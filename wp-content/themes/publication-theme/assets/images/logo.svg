@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+  <!-- Outer Shield / Emblem -->
+  <rect x="2" y="2" width="44" height="44" rx="8" fill="#0f172a" />
+  <rect x="4" y="4" width="40" height="40" rx="6" stroke="#b91c1c" stroke-width="2" />
+  
+  <!-- Editorial "P" Monogram -->
+  <path d="M16 12h10c4.418 0 8 3.134 8 7s-3.582 7-8 7h-6v10h-4V12zm4 10h6c2.209 0 4-1.343 4-3s-1.791-3-4-3h-6v6z" fill="#ffffff" />
+  
+  <!-- Red Nib / Quill Accent -->
+  <polygon points="32,30 38,36 30,38" fill="#b91c1c" />
+</svg>

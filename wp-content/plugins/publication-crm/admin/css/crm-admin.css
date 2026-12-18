@@ -1,0 +1,228 @@
+/**
+ * Publication CRM - Admin Styles
+ */
+
+/* Scope container */
+.crm-admin-wrap {
+  margin: 20px 20px 0 2px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+.crm-header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.crm-header-bar h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+/* Metric / KPI Cards */
+.crm-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.crm-stat-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 18px 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 150ms ease, box-shadow 150ms ease, border-color 150ms ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.crm-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08);
+  border-color: #cbd5e1;
+}
+
+.crm-stat-label {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.crm-stat-value {
+  font-size: 32px;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1;
+}
+
+.crm-stat-card.stat-total .crm-stat-value { color: #0f172a; }
+.crm-stat-card.stat-new .crm-stat-value { color: #2563eb; }
+.crm-stat-card.stat-contacted .crm-stat-value { color: #d97706; }
+.crm-stat-card.stat-qualified .crm-stat-value { color: #7c3aed; }
+.crm-stat-card.stat-converted .crm-stat-value { color: #16a34a; }
+.crm-stat-card.stat-lost .crm-stat-value { color: #dc2626; }
+
+/* Status Badges */
+.crm-badge {
+  display: inline-block;
+  padding: 3px 9px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-radius: 12px;
+  line-height: 1.3;
+}
+
+.crm-badge-new { background-color: #dbeafe; color: #1e40af; border: 1px solid #bfdbfe; }
+.crm-badge-contacted { background-color: #fef3c7; color: #92400e; border: 1px solid #fde68a; }
+.crm-badge-qualified { background-color: #ede9fe; color: #5b21b6; border: 1px solid #ddd6fe; }
+.crm-badge-converted { background-color: #dcfce7; color: #166534; border: 1px solid #bbf7d0; }
+.crm-badge-lost { background-color: #fee2e2; color: #991b1b; border: 1px solid #fecaca; }
+
+.crm-badge-enquiry {
+  background-color: #f1f5f9;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+}
+
+/* Filters & Search Toolbar */
+.crm-toolbar {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.crm-filter-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.crm-filter-form select,
+.crm-filter-form input[type="search"] {
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  font-size: 13px;
+  color: #1e293b;
+}
+
+/* Admin Card Panels */
+.crm-panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.crm-panel-header {
+  border-bottom: 1px solid #f1f5f9;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.crm-panel-header h2 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+/* Lead Detail View */
+.crm-detail-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 960px) {
+  .crm-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.crm-info-list {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  row-gap: 12px;
+  column-gap: 16px;
+  font-size: 14px;
+}
+
+.crm-info-label {
+  font-weight: 600;
+  color: #64748b;
+}
+
+.crm-info-value {
+  color: #0f172a;
+  word-break: break-word;
+}
+
+.crm-message-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 16px;
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  color: #1e293b;
+  margin-top: 10px;
+}
+
+/* Status Change Form in Detail View */
+.crm-status-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 18px;
+  margin-top: 16px;
+}
+
+.crm-status-box label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.crm-status-box select {
+  width: 100%;
+  margin-bottom: 12px;
+  height: 36px;
+}
+
+.crm-status-box .button-primary {
+  width: 100%;
+  height: 36px;
+  line-height: 34px;
+  text-align: center;
+  font-weight: 600;
+}

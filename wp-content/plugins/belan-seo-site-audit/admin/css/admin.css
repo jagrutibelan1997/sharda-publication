@@ -1,0 +1,847 @@
+/**
+ * Belan SEO Site Audit Admin Stylesheets
+ * High contrast text readability for both dark & light backgrounds.
+ *
+ * @package Belan_SEO_Site_Audit
+ */
+
+:root {
+	--sitemetra-primary: #2563eb;
+	--sitemetra-primary-hover: #1d4ed8;
+	--sitemetra-dark: #0f172a;
+	--sitemetra-card-bg: #ffffff;
+	--sitemetra-text-main: #0f172a;
+	--sitemetra-text-body: #334155;
+	--sitemetra-text-sub: #475569;
+	--sitemetra-border: #cbd5e1;
+	--sitemetra-bg-subtle: #f8fafc;
+
+	/* Passed / Good (High Contrast) */
+	--sitemetra-passed: #047857;
+	--sitemetra-passed-bg: #ecfdf5;
+	--sitemetra-passed-border: #6ee7b7;
+
+	/* Warning / Improve (High Contrast) */
+	--sitemetra-warning: #b45309;
+	--sitemetra-warning-bg: #fffbeb;
+	--sitemetra-warning-border: #fcd34d;
+
+	/* Error / Fix (High Contrast) */
+	--sitemetra-fix: #b91c1c;
+	--sitemetra-fix-bg: #fef2f2;
+	--sitemetra-fix-border: #fca5a5;
+}
+
+.sitemetra-wrap {
+	max-width: 1200px;
+	margin: 20px 20px 40px 0;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+	color: var(--sitemetra-text-body);
+}
+
+/* ==========================================================================
+   HEADER (Dark/Black Background - High Contrast Light Text)
+   ========================================================================== */
+.sitemetra-header {
+	background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+	color: #ffffff;
+	padding: 24px 32px;
+	border-radius: 12px;
+	margin-bottom: 24px;
+	box-shadow: 0 4px 20px rgba(15, 23, 42, 0.2);
+}
+
+.sitemetra-header-content {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.sitemetra-brand {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.sitemetra-brand h1 {
+	margin: 0;
+	font-size: 24px;
+	font-weight: 800;
+	color: #ffffff !important;
+	line-height: 1.2;
+}
+
+.sitemetra-subtitle {
+	margin: 4px 0 0 0;
+	font-size: 14px;
+	color: #cbd5e1 !important;
+	font-weight: 500;
+}
+
+.sitemetra-header-badge span {
+	background: rgba(255, 255, 255, 0.12);
+	color: #38bdf8 !important;
+	padding: 6px 14px;
+	border-radius: 20px;
+	font-size: 12px;
+	font-weight: 700;
+	border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+/* ==========================================================================
+   CARDS SYSTEM (White/Light Background - High Contrast Dark Text)
+   ========================================================================== */
+.sitemetra-card {
+	background: var(--sitemetra-card-bg);
+	border: 1px solid var(--sitemetra-border);
+	border-radius: 12px;
+	padding: 28px;
+	margin-bottom: 24px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+	color: var(--sitemetra-text-body);
+}
+
+.sitemetra-card-header h3 {
+	margin: 0 0 16px 0;
+	font-size: 18px;
+	font-weight: 700;
+	color: var(--sitemetra-text-main);
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+/* Hero Scan Card (Light Background) */
+.sitemetra-hero-card {
+	background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+	text-align: center;
+	padding: 40px;
+}
+
+.sitemetra-hero-inner {
+	max-width: 760px;
+	margin: 0 auto;
+}
+
+.sitemetra-hero-inner h2 {
+	font-size: 26px;
+	font-weight: 800;
+	color: var(--sitemetra-dark) !important;
+	margin-top: 0;
+	margin-bottom: 12px;
+}
+
+.sitemetra-hero-desc {
+	font-size: 15px;
+	color: var(--sitemetra-text-body) !important;
+	margin-bottom: 28px;
+	line-height: 1.6;
+}
+
+.sitemetra-input-group {
+	display: flex;
+	gap: 12px;
+	margin-bottom: 16px;
+}
+
+.sitemetra-url-input-wrapper {
+	position: relative;
+	flex: 1;
+}
+
+.sitemetra-input-icon {
+	position: absolute;
+	left: 14px;
+	top: 50%;
+	transform: translateY(-50%);
+	color: var(--sitemetra-text-sub);
+	font-size: 20px;
+}
+
+.sitemetra-url-input {
+	width: 100% !important;
+	height: 48px !important;
+	padding-left: 44px !important;
+	font-size: 16px !important;
+	color: var(--sitemetra-text-main) !important;
+	border: 2px solid var(--sitemetra-border) !important;
+	border-radius: 8px !important;
+	background: #ffffff !important;
+	box-sizing: border-box !important;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sitemetra-url-input:focus {
+	border-color: var(--sitemetra-primary) !important;
+	box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18) !important;
+	outline: none !important;
+}
+
+.sitemetra-submit-btn {
+	height: 48px !important;
+	line-height: 46px !important;
+	padding: 0 28px !important;
+	font-size: 15px !important;
+	font-weight: 700 !important;
+	background: var(--sitemetra-primary) !important;
+	border-color: var(--sitemetra-primary) !important;
+	color: #ffffff !important;
+	border-radius: 8px !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	gap: 8px !important;
+	cursor: pointer;
+}
+
+.sitemetra-submit-btn:hover {
+	background: var(--sitemetra-primary-hover) !important;
+	border-color: var(--sitemetra-primary-hover) !important;
+	color: #ffffff !important;
+}
+
+.sitemetra-options-row {
+	font-size: 14px;
+	color: var(--sitemetra-text-body);
+	margin-bottom: 24px;
+}
+
+.sitemetra-options-row select {
+	color: var(--sitemetra-text-main) !important;
+	font-weight: 600;
+}
+
+.sitemetra-features-grid {
+	display: flex;
+	justify-content: center;
+	gap: 24px;
+	border-top: 1px solid var(--sitemetra-border);
+	padding-top: 20px;
+	font-size: 14px;
+	color: var(--sitemetra-text-body);
+	font-weight: 500;
+}
+
+.sitemetra-feature-item {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+/* Notice */
+.sitemetra-notice {
+	padding: 12px 16px;
+	border-radius: 8px;
+	margin-top: 16px;
+	font-size: 14px;
+	text-align: left;
+}
+
+.sitemetra-notice-error {
+	display: none;
+	background: var(--sitemetra-fix-bg);
+	border: 1px solid var(--sitemetra-fix-border);
+	color: var(--sitemetra-fix);
+	font-weight: 600;
+}
+
+/* Scanning Card */
+.sitemetra-scanning-card {
+	display: none;
+	border-top: 4px solid var(--sitemetra-primary);
+}
+
+.sitemetra-results-wrapper {
+	display: none;
+}
+
+.sitemetra-scanning-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 20px;
+}
+
+.sitemetra-spinner-wrap {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.sitemetra-spinner-wrap h3 {
+	margin: 0;
+	font-size: 18px;
+	font-weight: 700;
+	color: var(--sitemetra-dark);
+}
+
+.sitemetra-progress-bar-container {
+	height: 12px;
+	background: #e2e8f0;
+	border-radius: 6px;
+	overflow: hidden;
+	margin-bottom: 8px;
+}
+
+.sitemetra-progress-bar-fill {
+	width: 5%;
+	height: 100%;
+	background: linear-gradient(90deg, #2563eb, #38bdf8);
+	transition: width 0.4s ease;
+}
+
+.sitemetra-progress-percentage-label {
+	text-align: right;
+	font-size: 14px;
+	font-weight: 800;
+	color: var(--sitemetra-primary);
+	margin-bottom: 20px;
+}
+
+.sitemetra-scan-stats-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 16px;
+	margin-bottom: 20px;
+}
+
+.sitemetra-stat-box {
+	background: var(--sitemetra-bg-subtle);
+	border: 1px solid var(--sitemetra-border);
+	padding: 16px;
+	border-radius: 8px;
+	text-align: center;
+}
+
+.sitemetra-stat-box .stat-label {
+	display: block;
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--sitemetra-text-sub);
+}
+
+.sitemetra-stat-box .stat-value {
+	font-size: 26px;
+	font-weight: 800;
+	color: var(--sitemetra-dark);
+}
+
+.sitemetra-current-url-box {
+	background: #f1f5f9;
+	border: 1px solid var(--sitemetra-border);
+	padding: 12px 16px;
+	border-radius: 8px;
+	font-size: 13px;
+}
+
+.sitemetra-current-url-box .current-label {
+	color: var(--sitemetra-text-body);
+	font-weight: 600;
+}
+
+.sitemetra-current-url-box code {
+	word-break: break-all;
+	color: var(--sitemetra-primary);
+	font-weight: 700;
+}
+
+/* Report Topbar */
+.sitemetra-report-topbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 24px;
+}
+
+.sitemetra-report-url-info h2 {
+	margin: 0;
+	font-size: 20px;
+	font-weight: 800;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	color: var(--sitemetra-dark);
+}
+
+.sitemetra-report-url-info h2 a {
+	color: var(--sitemetra-dark);
+	text-decoration: none;
+}
+
+.sitemetra-report-url-info h2 a:hover {
+	color: var(--sitemetra-primary);
+}
+
+.sitemetra-scan-timestamp {
+	font-size: 13px;
+	color: var(--sitemetra-text-sub);
+	font-weight: 500;
+}
+
+.sitemetra-report-actions {
+	display: flex;
+	gap: 8px;
+}
+
+/* ==========================================================================
+   SCORE HERO CARD (Dark/Black Background - High Contrast Text)
+   ========================================================================== */
+.sitemetra-score-hero-card {
+	background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+	color: #ffffff !important;
+}
+
+.sitemetra-hero-score-layout {
+	display: grid;
+	grid-template-columns: 180px 1fr;
+	gap: 32px;
+	align-items: center;
+	padding-bottom: 24px;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+	margin-bottom: 24px;
+}
+
+/* Circular SVG Radial Score Donut Graphic */
+.sitemetra-circle-score-graphic {
+	position: relative;
+	width: 150px;
+	height: 150px;
+	margin: 0 auto;
+}
+
+.sitemetra-score-svg {
+	transform: rotate(-90deg);
+}
+
+.score-circle-progress {
+	transition: stroke-dashoffset 0.8s ease;
+}
+
+.stroke-good { stroke: #10b981; }
+.stroke-improve { stroke: #f59e0b; }
+.stroke-fix { stroke: #ef4444; }
+
+.sitemetra-score-circle-inner {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+}
+
+.sitemetra-score-number {
+	font-size: 42px;
+	font-weight: 800;
+	line-height: 1;
+	color: #000000 !important;
+}
+
+.sitemetra-score-max {
+	font-size: 12px;
+	color: #cbd5e1 !important;
+	font-weight: 600;
+}
+
+.sitemetra-score-rating-pill {
+	margin-top: 4px;
+	padding: 3px 12px;
+	border-radius: 12px;
+	font-size: 11px;
+	font-weight: 800;
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+}
+
+.sitemetra-score-rating-pill.badge-good { background: #10b981; color: #ffffff !important; }
+.sitemetra-score-rating-pill.badge-improve { background: #f59e0b; color: #ffffff !important; }
+.sitemetra-score-rating-pill.badge-fix { background: #ef4444; color: #ffffff !important; }
+
+.sitemetra-kpi-summary-grid {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 16px;
+}
+
+.sitemetra-kpi-card {
+	background: rgba(255, 255, 255, 0.08);
+	border: 1px solid rgba(255, 255, 255, 0.15);
+	padding: 16px;
+	border-radius: 10px;
+	text-align: center;
+}
+
+.sitemetra-kpi-card .kpi-number {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	font-size: 22px;
+	font-weight: 800;
+	color: #ffffff !important;
+}
+
+.sitemetra-kpi-card .kpi-label {
+	font-size: 13px;
+	color: #e2e8f0 !important;
+	font-weight: 600;
+}
+
+.kpi-passed .kpi-number { color: #4ade80 !important; }
+.kpi-warning .kpi-number { color: #fbbf24 !important; }
+.kpi-fix .kpi-number { color: #f87171 !important; }
+
+/* SVG Circle Status Graphics */
+.sitemetra-circle-status {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	vertical-align: middle;
+}
+
+/* Category Grid on Dark Background */
+.sitemetra-category-scores-section h4 {
+	margin: 0 0 16px 0;
+	font-size: 14px;
+	color: #e2e8f0 !important;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	font-weight: 700;
+}
+
+.sitemetra-cat-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 16px;
+}
+
+.sitemetra-cat-item {
+	background: rgba(255, 255, 255, 0.08);
+	padding: 14px 18px;
+	border-radius: 8px;
+	border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sitemetra-cat-header {
+	display: flex;
+	justify-content: space-between;
+	font-size: 13px;
+	margin-bottom: 8px;
+	color: #ffffff !important;
+	font-weight: 600;
+}
+
+.sitemetra-cat-header strong {
+	color: #38bdf8 !important;
+}
+
+.sitemetra-cat-bar {
+	height: 8px;
+	background: rgba(255, 255, 255, 0.15);
+	border-radius: 4px;
+	overflow: hidden;
+}
+
+.sitemetra-cat-fill {
+	height: 100%;
+	background: #38bdf8;
+	border-radius: 4px;
+}
+
+/* Footer Notes */
+.sitemetra-hero-footer-notes {
+	margin-bottom: 20px;
+	font-size: 13px;
+}
+
+.sitemetra-disclaimer-note {
+	color: #cbd5e1;
+	margin: 0 0 8px 0;
+}
+
+.sitemetra-limit-note {
+	color: #fbbf24;
+	margin: 0;
+}
+
+/* ==========================================================================
+   STATUS BADGES & TAGS
+   ========================================================================== */
+.sitemetra-score-badge {
+	display: inline-block;
+	padding: 4px 12px;
+	border-radius: 12px;
+	font-weight: 800;
+	font-size: 12px;
+}
+
+.badge-good { 
+	background: var(--sitemetra-passed-bg); 
+	color: var(--sitemetra-passed) !important; 
+	border: 1px solid var(--sitemetra-passed-border); 
+}
+
+.badge-improve { 
+	background: var(--sitemetra-warning-bg); 
+	color: var(--sitemetra-warning) !important; 
+	border: 1px solid var(--sitemetra-warning-border); 
+}
+
+.badge-fix { 
+	background: var(--sitemetra-fix-bg); 
+	color: var(--sitemetra-fix) !important; 
+	border: 1px solid var(--sitemetra-fix-border); 
+}
+
+.sitemetra-status-tag {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	padding: 4px 10px;
+	border-radius: 12px;
+	font-size: 12px;
+	font-weight: 700;
+}
+
+.sitemetra-status-tag.passed { 
+	background: var(--sitemetra-passed-bg); 
+	color: var(--sitemetra-passed) !important; 
+	border: 1px solid var(--sitemetra-passed-border); 
+}
+
+.sitemetra-status-tag.warning { 
+	background: var(--sitemetra-warning-bg); 
+	color: var(--sitemetra-warning) !important; 
+	border: 1px solid var(--sitemetra-warning-border); 
+}
+
+.sitemetra-status-tag.fix { 
+	background: var(--sitemetra-fix-bg); 
+	color: var(--sitemetra-fix) !important; 
+	border: 1px solid var(--sitemetra-fix-border); 
+}
+
+/* ==========================================================================
+   RECOMMENDATIONS & DETAILS
+   ========================================================================== */
+.sitemetra-recommendation-item {
+	border: 1px solid var(--sitemetra-border);
+	border-left: 4px solid var(--sitemetra-warning);
+	padding: 16px;
+	border-radius: 8px;
+	margin-bottom: 12px;
+	background: var(--sitemetra-card-bg);
+}
+
+.sitemetra-recommendation-item.status-error {
+	border-left-color: var(--sitemetra-fix);
+}
+
+.sitemetra-rec-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 6px;
+}
+
+.sitemetra-rec-title {
+	font-size: 15px;
+	font-weight: 700;
+	color: var(--sitemetra-dark) !important;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.sitemetra-rec-desc {
+	font-size: 14px;
+	color: var(--sitemetra-text-body) !important;
+	line-height: 1.5;
+}
+
+.sitemetra-affected-urls-box {
+	display: none;
+	margin-top: 12px;
+	background: var(--sitemetra-bg-subtle);
+	padding: 12px 16px;
+	border-radius: 6px;
+	border: 1px solid var(--sitemetra-border);
+}
+
+.sitemetra-urls-list {
+	margin: 0;
+	padding-left: 20px;
+	font-size: 13px;
+}
+
+.sitemetra-urls-list li {
+	margin-bottom: 4px;
+}
+
+.sitemetra-urls-list a {
+	color: var(--sitemetra-primary);
+	text-decoration: none;
+	font-weight: 600;
+}
+
+.sitemetra-urls-list a:hover {
+	text-decoration: underline;
+}
+
+/* Table Controls */
+.sitemetra-table-header-controls {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 16px;
+}
+
+.sitemetra-table-filters {
+	display: flex;
+	gap: 12px;
+}
+
+.sitemetra-search-input {
+	min-width: 220px;
+	color: var(--sitemetra-text-main) !important;
+}
+
+/* History Actions */
+.column-actions-wide {
+	width: 340px;
+}
+
+.sitemetra-history-actions-wrap {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.sitemetra-history-actions-wrap .button-small {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 0 10px;
+	height: 28px;
+	line-height: 26px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.sitemetra-history-actions-wrap .dashicons {
+	font-size: 14px;
+	width: 14px;
+	height: 14px;
+	line-height: 26px;
+}
+
+/* Check Detail Grid */
+.sitemetra-detail-expand-row {
+	display: none;
+}
+
+.sitemetra-page-detail-card {
+	background: var(--sitemetra-bg-subtle);
+	padding: 20px;
+	border-radius: 8px;
+	border: 1px solid var(--sitemetra-border);
+}
+
+.sitemetra-detail-header h4 {
+	margin: 0 0 12px 0;
+	font-size: 15px;
+	font-weight: 700;
+	color: var(--sitemetra-dark);
+}
+
+.sitemetra-detail-header code {
+	color: var(--sitemetra-primary);
+	font-weight: 700;
+}
+
+.sitemetra-checks-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 12px;
+	margin-top: 12px;
+}
+
+.sitemetra-check-card {
+	background: #ffffff;
+	border: 1px solid var(--sitemetra-border);
+	padding: 14px 16px;
+	border-radius: 6px;
+}
+
+.sitemetra-check-card.status-passed { border-left: 4px solid var(--sitemetra-passed); }
+.sitemetra-check-card.status-warning { border-left: 4px solid var(--sitemetra-warning); }
+.sitemetra-check-card.status-error { border-left: 4px solid var(--sitemetra-fix); }
+
+.check-top {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 6px;
+}
+
+.check-title {
+	color: var(--sitemetra-dark) !important;
+	font-size: 14px;
+	font-weight: 700;
+}
+
+.check-icon {
+	display: inline-flex;
+	align-items: center;
+}
+
+.check-value-tag {
+	margin-left: auto;
+	font-size: 11px;
+	font-weight: 700;
+	background: #f1f5f9;
+	padding: 2px 8px;
+	border-radius: 4px;
+	color: var(--sitemetra-text-main) !important;
+	border: 1px solid var(--sitemetra-border);
+}
+
+.check-details-text {
+	font-size: 13px;
+	color: var(--sitemetra-text-body) !important;
+	line-height: 1.5;
+}
+
+.check-rec-text {
+	font-size: 13px;
+	color: var(--sitemetra-fix) !important;
+	font-weight: 600;
+	margin-top: 6px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 900px) {
+	.sitemetra-hero-score-layout {
+		grid-template-columns: 1fr;
+	}
+
+	.sitemetra-kpi-summary-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.sitemetra-cat-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.sitemetra-checks-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.sitemetra-input-group {
+		flex-direction: column;
+	}
+}

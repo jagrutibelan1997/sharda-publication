@@ -1,0 +1,163 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 2,
+    "title": "Premium Digital Marketing Theme",
+    "settings": {
+        "appearanceTools": true,
+        "layout": {
+            "contentSize": "840px",
+            "wideSize": "1240px"
+        },
+        "color": {
+            "palette": [
+                {
+                    "slug": "background",
+                    "color": "#0F172A",
+                    "name": "Background"
+                },
+                {
+                    "slug": "surface",
+                    "color": "#1E293B",
+                    "name": "Surface Card"
+                },
+                {
+                    "slug": "elevated",
+                    "color": "#334155",
+                    "name": "Elevated"
+                },
+                {
+                    "slug": "text",
+                    "color": "#F8FAFC",
+                    "name": "Body Text"
+                },
+                {
+                    "slug": "muted",
+                    "color": "#94A3B8",
+                    "name": "Muted Text"
+                },
+                {
+                    "slug": "primary",
+                    "color": "#FFFFFF",
+                    "name": "Primary Heading"
+                },
+                {
+                    "slug": "accent",
+                    "color": "#6366F1",
+                    "name": "Brand Accent"
+                },
+                {
+                    "slug": "border",
+                    "color": "#334155",
+                    "name": "Borders"
+                }
+            ]
+        },
+        "typography": {
+            "fluid": true,
+            "fontFamilies": [
+                {
+                    "fontFamily": "Plus Jakarta Sans, system-ui, -apple-system, sans-serif",
+                    "name": "Heading Font",
+                    "slug": "heading"
+                },
+                {
+                    "fontFamily": "Inter, system-ui, -apple-system, sans-serif",
+                    "name": "Body Font",
+                    "slug": "body"
+                }
+            ],
+            "fontSizes": [
+                {
+                    "name": "Small",
+                    "size": "0.875rem",
+                    "slug": "small"
+                },
+                {
+                    "name": "Medium",
+                    "size": "1rem",
+                    "slug": "medium"
+                },
+                {
+                    "name": "Large",
+                    "size": "1.25rem",
+                    "slug": "large"
+                },
+                {
+                    "name": "Extra Large",
+                    "size": "1.75rem",
+                    "slug": "x-large"
+                },
+                {
+                    "name": "Huge",
+                    "size": "2.5rem",
+                    "slug": "huge"
+                },
+                {
+                    "name": "Gigantic",
+                    "size": "3.5rem",
+                    "slug": "gigantic"
+                }
+            ]
+        }
+    },
+    "styles": {
+        "color": {
+            "background": "var(--wp--preset--color--background)",
+            "text": "var(--wp--preset--color--text)"
+        },
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--body)",
+            "fontSize": "var(--wp--preset--font-size--medium)",
+            "lineHeight": "1.6"
+        },
+        "elements": {
+            "heading": {
+                "color": {
+                    "text": "var(--wp--preset--color--primary)"
+                },
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--heading)",
+                    "fontWeight": "700"
+                }
+            },
+            "h1": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--gigantic)"
+                }
+            },
+            "h2": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--huge)"
+                }
+            },
+            "h3": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--x-large)"
+                }
+            },
+            "link": {
+                "color": {
+                    "text": "var(--wp--preset--color--accent)"
+                },
+                ":hover": {
+                    "color": {
+                        "text": "var(--wp--preset--color--primary)"
+                    }
+                }
+            },
+            "button": {
+                "color": {
+                    "background": "var(--wp--preset--color--accent)",
+                    "text": "#FFFFFF"
+                },
+                "border": {
+                    "radius": "var(--aisa-radius-md)"
+                },
+                "typography": {
+                    "fontWeight": "600",
+                    "fontSize": "1rem"
+                }
+            }
+        }
+    }
+}

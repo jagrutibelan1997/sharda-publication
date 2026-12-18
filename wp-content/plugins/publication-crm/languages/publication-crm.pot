@@ -1,0 +1,583 @@
+# Copyright (C) 2026 Jagruti Belan
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Publication CRM 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/publication-crm\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-09-28 07:24:41+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: Publication CRM POT Generator\n"
+"X-Domain: publication-crm\n"
+
+#: admin/contacts.php:34
+msgid "CRM Contacts Directory"
+msgstr ""
+
+#: admin/contacts.php:48
+msgid "Search contacts by name, email, company..."
+msgstr ""
+
+#: admin/contacts.php:53
+msgid "Search Contacts"
+msgstr ""
+
+#: admin/contacts.php:58
+msgid "Reset"
+msgstr ""
+
+#: admin/contacts.php:66
+#: admin/leads.php:100
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: admin/contacts.php:75
+msgid "No contacts registered in the system yet."
+msgstr ""
+
+#: admin/contacts.php:82
+msgid "Contact Name"
+msgstr ""
+
+#: admin/contacts.php:83
+#: admin/dashboard.php:79
+#: admin/leads.php:117
+msgid "Email"
+msgstr ""
+
+#: admin/contacts.php:84
+msgid "Phone"
+msgstr ""
+
+#: admin/contacts.php:85
+#: admin/dashboard.php:80
+#: admin/leads.php:118
+msgid "Company"
+msgstr ""
+
+#: admin/contacts.php:86
+msgid "Total Enquiries"
+msgstr ""
+
+#: admin/contacts.php:87
+#: admin/leads.php:122
+msgid "Created"
+msgstr ""
+
+#: admin/contacts.php:126
+#: admin/leads.php:187
+msgid "&laquo; Prev"
+msgstr ""
+
+#: admin/contacts.php:127
+#: admin/leads.php:188
+msgid "Next &raquo;"
+msgstr ""
+
+#: admin/dashboard.php:19
+#: includes/class-crm-admin.php:71
+msgid "CRM Dashboard"
+msgstr ""
+
+#: admin/dashboard.php:22
+msgid "Manage Leads"
+msgstr ""
+
+#: admin/dashboard.php:25
+msgid "View Contacts Directory"
+msgstr ""
+
+#: admin/dashboard.php:33
+msgid "Total Leads"
+msgstr ""
+
+#: admin/dashboard.php:38
+msgid "New Leads"
+msgstr ""
+
+#: admin/dashboard.php:43
+#: includes/class-crm-security.php:61
+msgid "Contacted"
+msgstr ""
+
+#: admin/dashboard.php:48
+#: includes/class-crm-security.php:62
+msgid "Qualified"
+msgstr ""
+
+#: admin/dashboard.php:53
+#: includes/class-crm-security.php:63
+msgid "Converted"
+msgstr ""
+
+#: admin/dashboard.php:58
+#: includes/class-crm-security.php:64
+msgid "Lost"
+msgstr ""
+
+#: admin/dashboard.php:66
+msgid "Recent Website Inquiries"
+msgstr ""
+
+#: admin/dashboard.php:68
+msgid "View All Leads →"
+msgstr ""
+
+#: admin/dashboard.php:73
+msgid "No leads received yet. Submit a message from the /contact/ page to see it here."
+msgstr ""
+
+#: admin/dashboard.php:78
+#: admin/leads.php:116
+msgid "Name"
+msgstr ""
+
+#: admin/dashboard.php:81
+#: admin/leads.php:119
+#: public/class-contact-form.php:235
+msgid "Enquiry Type"
+msgstr ""
+
+#: admin/dashboard.php:82
+#: admin/leads.php:121
+msgid "Status"
+msgstr ""
+
+#: admin/dashboard.php:83
+msgid "Received"
+msgstr ""
+
+#: admin/dashboard.php:115
+msgid "%s ago"
+msgstr ""
+
+#: admin/lead-detail.php:18
+msgid "Lead Not Found"
+msgstr ""
+
+#: admin/lead-detail.php:19
+msgid "The requested lead record could not be found or has been removed."
+msgstr ""
+
+#: admin/lead-detail.php:20
+#: admin/lead-detail.php:33
+msgid "← Back to Leads"
+msgstr ""
+
+#: admin/lead-detail.php:35
+msgid "Lead #%1$d: %2$s"
+msgstr ""
+
+#: admin/lead-detail.php:46
+msgid "Lead status was updated successfully."
+msgstr ""
+
+#: admin/lead-detail.php:57
+msgid "Contact Information"
+msgstr ""
+
+#: admin/lead-detail.php:60
+#: public/class-contact-form.php:161
+msgid "Full Name"
+msgstr ""
+
+#: admin/lead-detail.php:63
+#: public/class-contact-form.php:181
+msgid "Email Address"
+msgstr ""
+
+#: admin/lead-detail.php:68
+#: public/class-contact-form.php:201
+msgid "Phone Number"
+msgstr ""
+
+#: admin/lead-detail.php:73
+msgid "Not provided"
+msgstr ""
+
+#: admin/lead-detail.php:77
+msgid "Company / Org"
+msgstr ""
+
+#: admin/lead-detail.php:87
+msgid "Enquiry Details"
+msgstr ""
+
+#: admin/lead-detail.php:92
+#: public/class-contact-form.php:257
+msgid "Subject"
+msgstr ""
+
+#: admin/lead-detail.php:99
+msgid "Message Body"
+msgstr ""
+
+#: admin/lead-detail.php:111
+msgid "Lead Information"
+msgstr ""
+
+#: admin/lead-detail.php:115
+#: admin/leads.php:120
+msgid "Source"
+msgstr ""
+
+#: admin/lead-detail.php:118
+msgid "Current Status"
+msgstr ""
+
+#: admin/lead-detail.php:125
+msgid "Created Date"
+msgstr ""
+
+#: admin/lead-detail.php:128
+msgid "Updated Date"
+msgstr ""
+
+#: admin/lead-detail.php:138
+msgid "Change Lead Status"
+msgstr ""
+
+#: admin/lead-detail.php:148
+msgid "Update Status"
+msgstr ""
+
+#: admin/lead-detail.php:154
+msgid "Are you sure you want to permanently delete this lead?"
+msgstr ""
+
+#: admin/lead-detail.php:158
+msgid "Delete this lead record"
+msgstr ""
+
+#: admin/leads.php:41
+#: includes/class-crm-admin.php:81
+msgid "CRM Leads"
+msgstr ""
+
+#: admin/leads.php:48
+msgid "Lead was deleted successfully."
+msgstr ""
+
+#: admin/leads.php:62
+msgid "Search by name, email, company..."
+msgstr ""
+
+#: admin/leads.php:68
+msgid "All Statuses"
+msgstr ""
+
+#: admin/leads.php:78
+msgid "All Enquiry Types"
+msgstr ""
+
+#: admin/leads.php:87
+msgid "Filter"
+msgstr ""
+
+#: admin/leads.php:92
+msgid "Reset Filters"
+msgstr ""
+
+#: admin/leads.php:109
+msgid "No leads found matching your criteria."
+msgstr ""
+
+#: admin/leads.php:123
+msgid "Actions"
+msgstr ""
+
+#: admin/leads.php:161
+msgid "View"
+msgstr ""
+
+#: admin/leads.php:163
+msgid "Are you sure you want to delete this lead record?"
+msgstr ""
+
+#: admin/leads.php:167
+msgid "Delete"
+msgstr ""
+
+#: admin/settings.php:19
+#: includes/class-crm-admin.php:101
+msgid "CRM Settings"
+msgstr ""
+
+#: admin/settings.php:24
+msgid "Settings saved successfully."
+msgstr ""
+
+#: admin/settings.php:36
+msgid "Notification Email"
+msgstr ""
+
+#: admin/settings.php:47
+msgid "Email address to receive immediate lead alerts when a visitor submits the contact form."
+msgstr ""
+
+#: admin/settings.php:53
+msgid "Anti-Spam Honeypot"
+msgstr ""
+
+#: admin/settings.php:63
+msgid "Enable silent honeypot field protection on public contact form"
+msgstr ""
+
+#: admin/settings.php:69
+msgid "Uninstall Cleanup"
+msgstr ""
+
+#: admin/settings.php:80
+msgid "Drop custom CRM database tables if plugin is deleted via Plugins screen (Warning: Deletes all lead records)"
+msgstr ""
+
+#: admin/settings.php:89
+msgid "Save Settings"
+msgstr ""
+
+#: includes/class-crm-admin.php:59
+msgid "Publication CRM"
+msgstr ""
+
+#: includes/class-crm-admin.php:60
+msgid "CRM"
+msgstr ""
+
+#: includes/class-crm-admin.php:72
+#: publication-crm.php:135
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-crm-admin.php:82
+msgid "Leads"
+msgstr ""
+
+#: includes/class-crm-admin.php:91
+msgid "CRM Contacts"
+msgstr ""
+
+#: includes/class-crm-admin.php:92
+msgid "Contacts"
+msgstr ""
+
+#: includes/class-crm-admin.php:102
+#: publication-crm.php:134
+msgid "Settings"
+msgstr ""
+
+#: includes/class-crm-security.php:44
+msgid "General Enquiry"
+msgstr ""
+
+#: includes/class-crm-security.php:45
+msgid "Advertising"
+msgstr ""
+
+#: includes/class-crm-security.php:46
+msgid "Partnership"
+msgstr ""
+
+#: includes/class-crm-security.php:47
+msgid "Editorial"
+msgstr ""
+
+#: includes/class-crm-security.php:48
+msgid "Feedback"
+msgstr ""
+
+#: includes/class-crm-security.php:49
+msgid "Other"
+msgstr ""
+
+#: includes/class-crm-security.php:60
+msgid "New"
+msgstr ""
+
+#: includes/class-crm-security.php:90
+msgid "Submission rejected."
+msgstr ""
+
+#: includes/class-crm-security.php:97
+msgid "Full Name is required."
+msgstr ""
+
+#: includes/class-crm-security.php:103
+msgid "A valid Email Address is required."
+msgstr ""
+
+#: includes/class-crm-security.php:116
+msgid "Please select a valid Enquiry Type."
+msgstr ""
+
+#: includes/class-crm-security.php:122
+msgid "Subject is required."
+msgstr ""
+
+#: includes/class-crm-security.php:128
+msgid "Message is required."
+msgstr ""
+
+#: public/class-contact-form.php:96
+msgid "Sending Message..."
+msgstr ""
+
+#: public/class-contact-form.php:97
+#: public/class-contact-form.php:296
+msgid "Send Message"
+msgstr ""
+
+#: public/class-contact-form.php:98
+msgid "An unexpected error occurred. Please try again later."
+msgstr ""
+
+#: public/class-contact-form.php:99
+msgid "Please enter your full name."
+msgstr ""
+
+#: public/class-contact-form.php:100
+msgid "Please provide a valid email address."
+msgstr ""
+
+#: public/class-contact-form.php:101
+msgid "Please select an enquiry category."
+msgstr ""
+
+#: public/class-contact-form.php:102
+msgid "Please enter a subject."
+msgstr ""
+
+#: public/class-contact-form.php:103
+msgid "Please enter your message."
+msgstr ""
+
+#: public/class-contact-form.php:104
+msgid "Please resolve the highlighted errors below before submitting."
+msgstr ""
+
+#: public/class-contact-form.php:151
+msgid "Please leave this field empty"
+msgstr ""
+
+#: public/class-contact-form.php:171
+msgid "e.g. Eleanor Vance"
+msgstr ""
+
+#: public/class-contact-form.php:191
+msgid "name@organization.com"
+msgstr ""
+
+#: public/class-contact-form.php:202
+#: public/class-contact-form.php:219
+msgid "(optional)"
+msgstr ""
+
+#: public/class-contact-form.php:209
+msgid "+1 (555) 000-0000"
+msgstr ""
+
+#: public/class-contact-form.php:218
+msgid "Company / Organization"
+msgstr ""
+
+#: public/class-contact-form.php:226
+msgid "Acme Corp / Media Group"
+msgstr ""
+
+#: public/class-contact-form.php:240
+msgid "— Please Select an Enquiry Category —"
+msgstr ""
+
+#: public/class-contact-form.php:267
+msgid "Brief description of your enquiry"
+msgstr ""
+
+#: public/class-contact-form.php:276
+msgid "Message"
+msgstr ""
+
+#: public/class-contact-form.php:286
+msgid "Please provide detailed information so we can route your message to the appropriate editor or department..."
+msgstr ""
+
+#: public/class-contact-form.php:315
+msgid "Security verification failed. Please refresh the page and try again."
+msgstr ""
+
+#: public/class-contact-form.php:338
+msgid "We were unable to save your message due to an internal error. Please try again later."
+msgstr ""
+
+#: public/class-contact-form.php:352
+#: public/class-contact-form.php:402
+msgid "Thank you! Your message has been sent successfully. Our editorial and business team will review your enquiry shortly."
+msgstr ""
+
+#: public/class-contact-form.php:370
+msgid "Security validation failed. Please reload the page and submit again."
+msgstr ""
+
+#: public/class-contact-form.php:390
+msgid "We were unable to save your message due to a server error. Please try again."
+msgstr ""
+
+#: public/class-contact-form.php:423
+msgid "[%1$s CRM] New Lead: %2$s"
+msgstr ""
+
+#: public/class-contact-form.php:428
+msgid "A new website inquiry has been submitted on %s.nn"
+msgstr ""
+
+#: public/class-contact-form.php:430
+msgid "Lead ID: #%dn"
+msgstr ""
+
+#: public/class-contact-form.php:432
+msgid "Full Name: %sn"
+msgstr ""
+
+#: public/class-contact-form.php:434
+msgid "Email: %sn"
+msgstr ""
+
+#: public/class-contact-form.php:436
+msgid "Phone: %sn"
+msgstr ""
+
+#: public/class-contact-form.php:436
+#: public/class-contact-form.php:438
+msgid "N/A"
+msgstr ""
+
+#: public/class-contact-form.php:438
+msgid "Company / Org: %sn"
+msgstr ""
+
+#: public/class-contact-form.php:440
+msgid "Enquiry Type: %sn"
+msgstr ""
+
+#: public/class-contact-form.php:442
+msgid "Subject: %snn"
+msgstr ""
+
+#: public/class-contact-form.php:443
+msgid "Message:n"
+msgstr ""
+
+#: public/class-contact-form.php:448
+msgid "View & Manage Lead in Admin:n%sn"
+msgstr ""
+
+#: publication-crm.php:180
+msgid "Contact Us"
+msgstr ""
+
+#: publication-crm.php:186
+msgid "Have an editorial tip, partnership inquiry, advertising question, or feedback for our team? Please select the appropriate category below and send us a message. Our team typically responds within one business day."
+msgstr ""
+

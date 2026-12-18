@@ -1,0 +1,62 @@
+/*
+Theme Name: Agency Pulse Brand B
+Theme URI: https://wordpress.org/themes/aisa-premium-digital-marketing-theme/
+Author: AI Site Architect & Jagruti Belan
+Author URI: https://jagruti.dev/
+Description: Complete, modern, high-performance WordPress Full Site Editing (FSE) block theme generated intelligently by AI Site Architect.
+Version: 1.0.0
+Tested up to: 6.7
+Requires at least: 6.0
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: agency-pulse-brand-b
+Tags: block-patterns, full-site-editing, custom-colors, custom-header, custom-menu, responsive-layout, wide-blocks
+*/
+
+:root {
+  --aisa-bg: #0F172A;
+  --aisa-surface: #1E293B;
+  --aisa-elevated: #334155;
+  --aisa-text: #F8FAFC;
+  --aisa-muted: #94A3B8;
+  --aisa-primary: #FFFFFF;
+  --aisa-accent: #6366F1;
+  --aisa-border: #334155;
+  --aisa-radius-sm: 6px;
+  --aisa-radius-md: 12px;
+  --aisa-radius-lg: 20px;
+  --aisa-font-heading: Plus Jakarta Sans, system-ui, -apple-system, sans-serif;
+  --aisa-font-body: Inter, system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--aisa-bg);
+  color: var(--aisa-text);
+  font-family: var(--aisa-font-body);
+  margin: 0;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--aisa-font-heading);
+  color: var(--aisa-primary);
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+a {
+  color: var(--aisa-accent);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+a:hover {
+  filter: brightness(1.15);
+}

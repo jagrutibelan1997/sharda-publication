@@ -1,0 +1,331 @@
+/**
+ * Publication Theme - Multilingual Language Switcher
+ * 
+ * Floating right-mid corner language switcher for English, Hindi, and Marathi.
+ * Performance-focused, WCAG accessible, Dark Mode compliant.
+ */
+
+/* ==========================================================================
+   1. Floating Right-Mid Corner Widget
+   ========================================================================== */
+.pub-lang-widget {
+  position: fixed;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 999999;
+  font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Floating Trigger Button */
+.pub-lang-trigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--color-surface, #ffffff);
+  color: var(--color-primary, #0f172a);
+  border: 1px solid var(--color-border, #cbd5e1);
+  border-radius: 9999px;
+  padding: 8px 14px 8px 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+  transition: all var(--transition-normal, 200ms ease);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.pub-lang-trigger:hover,
+.pub-lang-trigger:focus-visible {
+  background-color: var(--color-surface-elevated, #f1f5f9);
+  border-color: var(--color-accent, #b91c1c);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16);
+  outline: none;
+}
+
+.pub-lang-trigger .pub-lang-globe-icon {
+  width: 18px;
+  height: 18px;
+  color: var(--color-accent, #b91c1c);
+  flex-shrink: 0;
+}
+
+.pub-lang-trigger .pub-lang-active-label {
+  font-weight: 700;
+  color: var(--color-primary, #0f172a);
+  letter-spacing: 0.01em;
+}
+
+.pub-lang-trigger .pub-lang-chevron {
+  width: 14px;
+  height: 14px;
+  color: var(--color-muted, #64748b);
+  transition: transform var(--transition-fast, 150ms ease);
+}
+
+.pub-lang-widget.is-open .pub-lang-chevron {
+  transform: rotate(180deg);
+}
+
+/* ==========================================================================
+   2. Flyout Language Selector Drawer (Opens towards center)
+   ========================================================================== */
+.pub-lang-dropdown {
+  position: absolute;
+  right: calc(100% + 12px);
+  top: 50%;
+  transform: translateY(-50%) scale(0.95);
+  transform-origin: right center;
+  background-color: var(--color-surface, #ffffff);
+  border: 1px solid var(--color-border, #cbd5e1);
+  border-radius: var(--radius-lg, 12px);
+  box-shadow: 0 12px 32px -4px rgba(0, 0, 0, 0.18), 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 250px;
+  max-width: calc(100vw - 48px);
+  box-sizing: border-box;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity var(--transition-fast, 150ms ease), transform var(--transition-fast, 150ms ease), visibility var(--transition-fast, 150ms ease);
+  overflow: hidden;
+  padding: 8px;
+}
+
+.pub-lang-widget.is-open .pub-lang-dropdown {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(-50%) scale(1);
+}
+
+.pub-lang-header {
+  padding: 8px 10px 6px;
+  border-bottom: 1px solid var(--color-border, #e2e8f0);
+  margin-bottom: 6px;
+}
+
+.pub-lang-title {
+  display: block;
+  font-size: 0.6875rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-muted, #64748b);
+}
+
+.pub-lang-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pub-lang-option-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 12px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md, 8px);
+  cursor: pointer;
+  text-align: left;
+  transition: all var(--transition-fast, 150ms ease);
+  font-family: inherit;
+}
+
+.pub-lang-option-btn:hover,
+.pub-lang-option-btn:focus-visible {
+  background-color: var(--color-surface-elevated, #f8fafc);
+  border-color: var(--color-border, #e2e8f0);
+  outline: none;
+}
+
+.pub-lang-option-btn.is-active {
+  background-color: rgba(185, 28, 28, 0.08);
+  border-color: rgba(185, 28, 28, 0.25);
+}
+
+.pub-lang-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.pub-lang-native {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--color-primary, #0f172a);
+}
+
+.pub-lang-english-sub {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  color: var(--color-muted, #64748b);
+  margin-top: 1px;
+}
+
+.pub-lang-check-icon {
+  width: 16px;
+  height: 16px;
+  color: var(--color-accent, #b91c1c);
+  opacity: 0;
+  transition: opacity var(--transition-fast, 150ms ease);
+}
+
+.pub-lang-option-btn.is-active .pub-lang-check-icon {
+  opacity: 1;
+}
+
+/* ==========================================================================
+   3. Dark Mode Tokens & Overrides
+   ========================================================================== */
+html[data-theme="dark"] .pub-lang-trigger {
+  background-color: var(--color-surface-elevated, #1e293b);
+  color: var(--color-primary, #f8fafc);
+  border-color: var(--color-border-dark, #374151);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+}
+
+html[data-theme="dark"] .pub-lang-trigger:hover,
+html[data-theme="dark"] .pub-lang-trigger:focus-visible {
+  background-color: #273549;
+  border-color: var(--color-accent, #ef4444);
+}
+
+html[data-theme="dark"] .pub-lang-trigger .pub-lang-globe-icon {
+  color: var(--color-accent, #ef4444);
+}
+
+html[data-theme="dark"] .pub-lang-dropdown {
+  background-color: var(--color-surface, #111827);
+  border-color: var(--color-border, #1f2937);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+}
+
+html[data-theme="dark"] .pub-lang-header {
+  border-bottom-color: var(--color-border, #1f2937);
+}
+
+html[data-theme="dark"] .pub-lang-option-btn:hover,
+html[data-theme="dark"] .pub-lang-option-btn:focus-visible {
+  background-color: var(--color-surface-elevated, #1e293b);
+  border-color: var(--color-border-dark, #374151);
+}
+
+html[data-theme="dark"] .pub-lang-option-btn.is-active {
+  background-color: rgba(239, 68, 68, 0.15);
+  border-color: rgba(239, 68, 68, 0.4);
+}
+
+html[data-theme="dark"] .pub-lang-option-btn.is-active .pub-lang-native {
+  color: #f87171;
+}
+
+html[data-theme="dark"] .pub-lang-check-icon {
+  color: var(--color-accent, #ef4444);
+}
+
+/* ==========================================================================
+   4. Typography Optimization for Devanagari Scripts (Hindi & Marathi)
+   ========================================================================== */
+html[lang="hi"],
+html[lang="mr"] {
+  font-family: "Noto Sans Devanagari", "Mukta", "Mangal", "Kokila", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+html[lang="hi"] body,
+html[lang="mr"] body {
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+}
+
+/* ==========================================================================
+   5. Clean Suppression of Google Translation Banner / Tooltip Overlays
+   ========================================================================== */
+.goog-te-banner-frame.skiptranslate,
+.goog-te-banner-frame,
+iframe.goog-te-banner-frame,
+#goog-gt-tt,
+.goog-te-balloon-frame {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+body {
+  top: 0px !important;
+  position: static !important;
+}
+
+#google_translate_element {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+.skiptranslate:not(.pub-lang-widget) {
+  display: none !important;
+}
+
+.goog-tooltip,
+.goog-tooltip:hover {
+  display: none !important;
+}
+
+.goog-text-highlight {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* ==========================================================================
+   6. Mobile Breakpoints
+   ========================================================================== */
+@media (max-width: 640px) {
+  .pub-lang-widget {
+    right: 12px;
+  }
+
+  .pub-lang-trigger {
+    padding: 8px 10px;
+    font-size: 0.75rem;
+    min-height: 40px;
+  }
+
+  .pub-lang-trigger .pub-lang-active-label {
+    display: none; /* Icon-only compact pill on small mobile screens */
+  }
+
+  .pub-lang-dropdown {
+    width: 220px;
+    max-width: calc(100vw - 64px);
+    right: calc(100% + 8px);
+  }
+}
+
+@media (max-width: 380px) {
+  .pub-lang-widget {
+    right: 8px;
+  }
+
+  .pub-lang-trigger {
+    padding: 6px 8px;
+  }
+
+  .pub-lang-dropdown {
+    width: 200px;
+    max-width: calc(100vw - 52px);
+    right: calc(100% + 6px);
+    padding: 6px;
+  }
+
+  .pub-lang-option-btn {
+    padding: 8px 10px;
+    font-size: 0.8125rem;
+  }
+}

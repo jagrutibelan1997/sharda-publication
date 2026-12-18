@@ -1,0 +1,12 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+	<rect width="256" height="256" rx="48" fill="url(#belanSeoGrad)" />
+	<path d="M70 80H186M70 120H186M70 160H140" stroke="white" stroke-width="14" stroke-linecap="round"/>
+	<circle cx="176" cy="160" r="32" fill="#10B981"/>
+	<path d="M162 160L172 170L192 150" stroke="white" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+	<defs>
+		<linearGradient id="belanSeoGrad" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#2563EB"/>
+			<stop offset="1" stop-color="#1D4ED8"/>
+		</linearGradient>
+	</defs>
+</svg>

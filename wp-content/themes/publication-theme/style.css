@@ -1,0 +1,20 @@
+/*
+Theme Name: Publication Theme
+Theme URI: https://example.com/publication-theme
+Author: Jagruti Belan
+Author URI: https://example.com
+Description: A high-traffic, performance-focused, accessible, and Gutenberg-ready WordPress publication theme built for enterprise scale and WordPress VIP standards.
+Version: 1.0.0
+Requires at least: 6.5
+Tested up to: 6.7
+Requires PHP: 8.1
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: publication-theme
+Tags: news, magazine, publication, editorial, accessibility-ready, block-patterns, custom-menu, featured-images, responsive-layout, theme-options
+*/
+
+/* 
+ * Primary styles are modularized and compiled in assets/css/main.css.
+ * This stylesheet serves as the WordPress theme registry and base fallbacks.
+ */

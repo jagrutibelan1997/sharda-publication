@@ -1,0 +1,174 @@
+/* Theme Custom Animations & Micro-Interactions */
+a {
+  color: var(--wp--preset--color--accent, #6366f1);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+a:hover {
+  filter: brightness(1.2);
+}
+
+.wp-block-button__link,
+.wp-element-button,
+a.wp-block-button__link {
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-weight: 700 !important;
+  transition: transform 0.15s ease, filter 0.15s ease, box-shadow 0.15s ease;
+}
+
+.aisa-btn-primary a,
+.wp-block-button.aisa-btn-primary a {
+  background-color: var(--wp--preset--color--accent, #6366f1) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.4);
+}
+
+.aisa-btn-secondary a,
+.wp-block-button.aisa-btn-secondary a {
+  background-color: var(--wp--preset--color--surface, #1e293b) !important;
+  color: var(--wp--preset--color--text, #f8fafc) !important;
+  border: 1px solid var(--wp--preset--color--border, #334155) !important;
+}
+
+.aisa-hero-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.aisa-hero-badge {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  background: rgba(99, 102, 241, 0.12);
+  border-radius: 9999px;
+  border: 1px solid rgba(99, 102, 241, 0.25);
+}
+
+.aisa-card-service > div,
+.aisa-project-card > div {
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
+}
+
+.aisa-card-service > div:hover,
+.aisa-project-card > div:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.15);
+}
+
+.wp-block-button__link {
+  transition: transform 0.15s ease, filter 0.15s ease, box-shadow 0.15s ease;
+}
+
+.wp-block-button__link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px -5px rgba(99, 102, 241, 0.35);
+}
+
+.aisa-faq-item summary {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.aisa-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.aisa-faq-item summary::after {
+  content: '+';
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: var(--wp--preset--color--accent);
+  transition: transform 0.2s ease;
+}
+
+.aisa-faq-item[open] summary::after {
+  transform: rotate(45deg);
+}
+
+/* Article and Editorial Styles */
+.taxonomy-post_tag a,
+.aisa-tag-pills a {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  margin: 0.2rem 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border-radius: 9999px;
+  background: var(--wp--preset--color--surface, rgba(255,255,255,0.06));
+  border: 1px solid var(--wp--preset--color--border, rgba(255,255,255,0.12));
+  color: var(--wp--preset--color--text, inherit) !important;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+}
+
+.taxonomy-post_tag a:hover,
+.aisa-tag-pills a:hover {
+  background: var(--wp--preset--color--accent, #6366f1) !important;
+  color: #ffffff !important;
+  border-color: var(--wp--preset--color--accent, #6366f1) !important;
+}
+
+.taxonomy-category a,
+.aisa-badge-category a,
+.aisa-card-category a {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-radius: 6px;
+  background: rgba(99, 102, 241, 0.12);
+  color: var(--wp--preset--color--accent, #6366f1) !important;
+  text-decoration: none !important;
+}
+
+.aisa-article-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.aisa-article-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px -8px rgba(0, 0, 0, 0.25);
+}
+
+.aisa-author-bio-card {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.wp-block-comments {
+  margin-top: 3.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--wp--preset--color--border, rgba(255, 255, 255, 0.1));
+}
+
+.wp-block-comments .comment-form input[type="text"],
+.wp-block-comments .comment-form input[type="email"],
+.wp-block-comments .comment-form textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--wp--preset--color--border, #334155);
+  background: var(--wp--preset--color--surface, #1e293b);
+  color: var(--wp--preset--color--text, #f8fafc);
+  box-sizing: border-box;
+  margin-top: 0.4rem;
+}
+
+.wp-block-comments .form-submit input[type="submit"] {
+  background: var(--wp--preset--color--accent, #6366f1);
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem 1.8rem;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.wp-block-comments .form-submit input[type="submit"]:hover {
+  filter: brightness(1.15);
+}

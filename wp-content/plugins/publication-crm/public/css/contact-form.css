@@ -1,0 +1,325 @@
+/**
+ * Publication CRM - Contact Form Styles
+ * 
+ * Harmonizes with Publication Theme design system, typography,
+ * spacing, and dark/light color tokens.
+ */
+
+.publication-crm-form-container {
+  max-width: var(--max-width-content, 780px);
+  margin: var(--spacing-lg, 2rem) auto;
+  font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif);
+  color: var(--color-primary, #0f172a);
+}
+
+.crm-form-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md, 1.25rem);
+  margin-bottom: var(--spacing-lg, 2rem);
+}
+
+.crm-field-group {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.crm-col-full {
+  flex: 0 0 100%;
+  width: 100%;
+}
+
+.crm-col-half {
+  flex: 1 1 calc(50% - (var(--spacing-md, 1.25rem) / 2));
+  min-width: 260px;
+}
+
+.crm-label {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--color-primary, #0f172a);
+  margin-bottom: 0.4rem;
+}
+
+.crm-required {
+  color: var(--color-accent, #b91c1c);
+  font-weight: 800;
+}
+
+.crm-optional {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: var(--color-muted, #64748b);
+  margin-left: 0.25rem;
+}
+
+.crm-input,
+.crm-select,
+.crm-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 0.9375rem;
+  color: var(--color-primary, #0f172a);
+  background-color: var(--color-background, #ffffff);
+  border: 1px solid var(--color-border-dark, #cbd5e1);
+  border-radius: var(--radius-sm, 3px);
+  padding: 0.75rem 1rem;
+  transition: border-color var(--transition-fast, 150ms ease), box-shadow var(--transition-fast, 150ms ease), background-color var(--transition-fast, 150ms ease);
+}
+
+.crm-select-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.crm-select {
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  padding-right: 2.5rem;
+  background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpolyline%20points%3D%226%209%2012%2015%2018%209%22%3E%3C%2Fpolyline%3E%3C%2Fsvg%3E');
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 16px;
+}
+
+.crm-textarea {
+  resize: vertical;
+  min-height: 140px;
+  line-height: 1.6;
+}
+
+.crm-input:focus,
+.crm-select:focus,
+.crm-textarea:focus {
+  outline: none;
+  border-color: var(--color-accent, #b91c1c);
+  box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.12);
+}
+
+.crm-field-group.has-error .crm-input,
+.crm-field-group.has-error .crm-select,
+.crm-field-group.has-error .crm-textarea {
+  border-color: var(--color-accent, #b91c1c);
+}
+
+.crm-field-error {
+  display: none;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--color-accent, #b91c1c);
+  margin-top: 0.35rem;
+}
+
+.crm-field-group.has-error .crm-field-error {
+  display: block;
+}
+
+/* Button & Actions */
+.crm-form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: var(--spacing-sm, 0.75rem);
+}
+
+.crm-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  background-color: var(--color-btn-bg, #0f172a);
+  color: var(--color-btn-text, #ffffff);
+  border: none;
+  padding: 0.85rem 2.25rem;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  border-radius: var(--radius-sm, 3px);
+  cursor: pointer;
+  box-shadow: var(--shadow-sm, 0 1px 2px rgba(0, 0, 0, 0.05));
+  transition: background-color var(--transition-fast, 150ms ease), transform var(--transition-fast, 150ms ease);
+}
+
+.crm-submit-btn:hover:not(:disabled) {
+  background-color: var(--color-btn-hover-bg, #b91c1c);
+  color: var(--color-btn-hover-text, #ffffff);
+  transform: translateY(-1px);
+}
+
+.crm-submit-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.crm-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Button Loading Spinner */
+.crm-btn-spinner {
+  display: none;
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: #ffffff;
+  animation: crm-spin 0.7s linear infinite;
+}
+
+.crm-submit-btn.is-loading .crm-btn-spinner {
+  display: inline-block;
+}
+
+@keyframes crm-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Alerts */
+.crm-form-alerts {
+  margin-bottom: var(--spacing-md, 1.25rem);
+}
+
+.crm-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-md, 6px);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  margin-bottom: var(--spacing-md, 1.25rem);
+  animation: crmFadeIn 250ms ease;
+}
+
+.crm-alert svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.crm-alert-success {
+  background-color: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+.crm-alert-error {
+  background-color: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+@keyframes crmFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Dark Mode Tokens & Overrides */
+html[data-theme="dark"] .crm-input,
+html[data-theme="dark"] .crm-select,
+html[data-theme="dark"] .crm-textarea {
+  background-color: var(--color-surface-elevated, #1e293b);
+  color: var(--color-primary, #f8fafc);
+  border-color: var(--color-border-dark, #374151);
+}
+
+html[data-theme="dark"] .crm-alert-success {
+  background-color: rgba(6, 95, 70, 0.2);
+  color: #6ee7b7;
+  border-color: #065f46;
+}
+
+html[data-theme="dark"] .crm-alert-error {
+  background-color: rgba(153, 27, 27, 0.25);
+  color: #fca5a5;
+  border-color: #991b1b;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) .crm-input,
+  html:not([data-theme="light"]) .crm-select,
+  html:not([data-theme="light"]) .crm-textarea {
+    background-color: var(--color-surface-elevated, #1e293b);
+    color: var(--color-primary, #f8fafc);
+    border-color: var(--color-border-dark, #374151);
+  }
+
+  html:not([data-theme="light"]) .crm-alert-success {
+    background-color: rgba(6, 95, 70, 0.2);
+    color: #6ee7b7;
+    border-color: #065f46;
+  }
+
+  html:not([data-theme="light"]) .crm-alert-error {
+    background-color: rgba(153, 27, 27, 0.25);
+    color: #fca5a5;
+    border-color: #991b1b;
+  }
+}
+
+/* ==========================================================================
+   Responsive Adaptations for All Devices (Mobile, Tablet, Desktop)
+   ========================================================================== */
+@media (max-width: 640px) {
+  .publication-crm-form-container {
+    margin: 1.25rem auto 2.5rem;
+    padding: 0;
+  }
+
+  .crm-form-grid {
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .crm-col-half {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 100%;
+  }
+
+  .crm-input,
+  .crm-select,
+  .crm-textarea {
+    font-size: 16px; /* Prevents auto-zoom on iOS Safari */
+    padding: 0.8rem 0.875rem;
+    border-radius: var(--radius-sm, 4px);
+  }
+
+  .crm-label {
+    font-size: 0.875rem;
+    margin-bottom: 0.3rem;
+  }
+
+  .crm-form-actions {
+    margin-top: 0.5rem;
+  }
+
+  .crm-submit-btn {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+    justify-content: center;
+    border-radius: var(--radius-sm, 4px);
+  }
+
+  .crm-alert {
+    padding: 0.875rem 1rem;
+    font-size: 0.875rem;
+    gap: 0.5rem;
+  }
+}

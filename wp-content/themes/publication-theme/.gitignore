@@ -1,0 +1,30 @@
+# Dependencies
+/node_modules/
+/vendor/
+
+# OS and Editor metadata
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment & Credentials
+.env
+.env.*
+!*.example
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build and Temp artifacts
+/build/
+/dist/
+*.zip
+*.tar.gz
+.sass-cache/
+.phpunit.result.cache

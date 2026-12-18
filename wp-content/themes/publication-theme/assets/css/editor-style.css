@@ -1,0 +1,111 @@
+/**
+ * Publication Theme - Gutenberg Block Editor Stylesheet
+ * 
+ * Ensures WYSIWYG parity between WordPress block editor and front-end.
+ */
+
+.editor-styles-wrapper {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: #1e293b;
+}
+
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3,
+.editor-styles-wrapper h4,
+.editor-styles-wrapper h5,
+.editor-styles-wrapper h6 {
+  font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.editor-styles-wrapper blockquote {
+  font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  font-size: 1.35rem;
+  font-style: italic;
+  line-height: 1.5;
+  border-left: 4px solid #b91c1c;
+  padding-left: 1.5rem;
+  color: #334155;
+}
+
+.editor-styles-wrapper a {
+  color: #0f172a;
+  text-decoration: underline;
+}
+
+.editor-styles-wrapper a:hover {
+  color: #b91c1c;
+}
+
+.editor-styles-wrapper p.is-style-editorial-lead {
+  font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  font-size: 1.35rem;
+  line-height: 1.5;
+  color: #0f172a;
+  font-weight: 500;
+  margin-bottom: 1.75rem;
+}
+
+.editor-styles-wrapper .wp-block-group.is-style-key-takeaways-card {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #b91c1c;
+  border-radius: 4px;
+  padding: 1.75rem;
+  margin: 2.5rem 0;
+}
+
+.editor-styles-wrapper blockquote.is-style-editorial-minimal {
+  border-left: 2px solid #0f172a;
+  padding-left: 1.25rem;
+  font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  font-style: italic;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: #0f172a;
+  margin: 2rem 0;
+}
+
+.editor-styles-wrapper .editorial-stat-callout {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 5px solid #b91c1c;
+  border-radius: 4px;
+  padding: 1.75rem;
+  margin: 2rem 0;
+}
+
+.editor-styles-wrapper .editorial-stat-figure {
+  font-family: Charter, "Bitstream Charter", Cambria, Georgia, serif;
+  font-size: 3rem;
+  font-weight: 800;
+  color: #b91c1c;
+  line-height: 1;
+}
+
+.editor-styles-wrapper .editorial-perspectives-grid {
+  display: flex;
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.editor-styles-wrapper .editorial-perspective-col {
+  flex: 1;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  padding: 1.25rem;
+}
+
+.editor-styles-wrapper .editorial-perspective-col.perspective-pro {
+  border-top: 3px solid #16a34a;
+}
+
+.editor-styles-wrapper .editorial-perspective-col.perspective-con {
+  border-top: 3px solid #b91c1c;
+}
+
