@@ -66,6 +66,24 @@ function publication_theme_scripts() {
 		)
 	);
 
+	// Advertisement banner rotator (vanilla JS, deferred, zero dependencies).
+	$ads_js_version = PUBLICATION_THEME_VERSION;
+	$ads_js_path    = PUBLICATION_THEME_DIR . '/assets/js/ads-rotator.js';
+	if ( defined( 'WP_DEBUG' ) && WP_DEBUG && file_exists( $ads_js_path ) ) {
+		$ads_js_version = (string) filemtime( $ads_js_path );
+	}
+
+	wp_enqueue_script(
+		'publication-theme-ads-rotator',
+		PUBLICATION_THEME_URI . '/assets/js/ads-rotator.js',
+		array(),
+		$ads_js_version,
+		array(
+			'strategy'  => 'defer',
+			'in_footer' => true,
+		)
+	);
+
 	// Threaded comment reply script.
 	if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
 		wp_enqueue_script( 'comment-reply' );
